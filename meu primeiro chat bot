@@ -1,6 +1,6 @@
 import os
 # Linha 3: Sua chave
-os.environ['GROQ_API_KEY'] = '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'
+os.environ['GROQ_API_KEY'] = 'sua chave aqui'
 
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_groq import ChatGroq
